@@ -1,0 +1,12 @@
+=== (a) Jacobiano analítico vs numérico ===
+q=[ 0.   -1.57  1.57 -1.57 -1.57  0.  ]  erro max |J - J_num| = 8.24e-11
+q=[ 0.3  -1.2   1.4  -1.5  -1.57  0.2 ]  erro max |J - J_num| = 1.05e-10
+q=[-0.6 -1.8  2.  -1.2 -1.4  0.5]  erro max |J - J_num| = 7.57e-11
+q=[ 1.  -1.   0.8 -1.  -1.2 -0.7]  erro max |J - J_num| = 1.01e-10
+Pior erro: 1.05e-10  ->  OK
+
+=== (b) FK vs getActualTCPPose (URSim) ===
+q=[ 0.   -1.57  1.57 -1.57 -1.57  0.  ]  erro pos = 0.000 mm  erro orient = 0.000 deg
+q=[ 0.3  -1.2   1.4  -1.5  -1.57  0.2 ]  erro pos = 0.000 mm  erro orient = 0.000 deg
+q=[-0.6 -1.8  2.  -1.2 -1.4  0.5]  erro pos = 0.000 mm  erro orient = 0.000 deg
+q=[ 1.  -1.   0.8 -1.  -1.2 -0.7]  erro pos = 0.000 mm  erro orient = 0.000 deg
