@@ -2,7 +2,7 @@
 # TS1 — Controle e Segurança via Jacobiano no UR10 (URSim + RTDE)
 
 - **Vídeo demonstrativo (YouTube):** https://youtu.be/wJIo6ujOZqI
-- **Relatório técnico completo:** [relatorio.md](relatorio.md)
+- **Relatório técnico completo:** [relatorio_Marcela.md](relatorio_Marcela.md)
 
 Duas aplicações em que o Jacobiano geométrico do UR10 é o protagonista:
 
@@ -26,7 +26,7 @@ Duas aplicações em que o Jacobiano geométrico do UR10 é o protagonista:
 | 29999 | Dashboard |
 | 6080 / 5900 | VNC do teach pendant virtual |
 
-O IP padrão é `127.0.0.1`. Para outro IP (ex.: VM): `export UR_IP=192.168.56.101` (Windows: `set UR_IP=...`) ou `--ip IP` em cada script.
+O IP padrão configurado em `config.py` é **`192.168.56.102`** (VM VirtualBox). Para outro IP: `export UR_IP=192.168.56.101` (Windows PowerShell: `$env:UR_IP="192.168.56.101"`) ou passe `--ip IP` em cada script.
 
 ## Preparação do robô no URSim
 1. Teach pendant virtual: estado do robô → **ON** → **START** (libera os freios).

@@ -1,5 +1,9 @@
+
 # Relatório Técnico — TS1: Engenharia de Controle e Segurança via Jacobiano no UR10
 
+**Nome:** Marcela Bittar Rodrigues Borges  
+**Repositório GitHub:** https://github.com/marcelabittarrb/ts1-jacobiano-ur10  
+**Vídeo Demonstrativo:** https://youtu.be/wJIo6ujOZqI
 **Disciplina:** Robótica Industrial / Controle de Manipuladores  
 **Plataforma:** Universal Robots UR10 (CB3 / PolyScope 3.15) via URSim e interface RTDE em Python  
 
