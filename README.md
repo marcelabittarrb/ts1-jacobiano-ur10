@@ -1,4 +1,8 @@
+**Nome:** Marcela Bittar Rodrigues Borges
 # TS1 — Controle e Segurança via Jacobiano no UR10 (URSim + RTDE)
+
+- **Vídeo demonstrativo (YouTube):** https://youtu.be/wJIo6ujOZqI
+- **Relatório técnico completo:** [relatorio.md](relatorio.md)
 
 Duas aplicações em que o Jacobiano geométrico do UR10 é o protagonista:
 
